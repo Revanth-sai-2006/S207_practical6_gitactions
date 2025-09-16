@@ -7,7 +7,7 @@
     RUN apt-get update && apt-get install -y git
     
     # Clone your backend repo
-    RUN git clone https://github.com/srithars/s207-ecomm-backend-docker.git .
+    RUN git clone https://github.com/Revanth-sai-2006/s207-ecomm-backend-docker.git .
 
     RUN mvn clean package -DskipTests
 
